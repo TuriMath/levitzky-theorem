@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+e2bf3d952363ede2752fac67e4c5a69030e7972460591d0d239d964535cd2836  Theorems/LevitzkyTheorem/A.lean
+e0f401508969a2c4a152d55da1b70ef493ac0addfa0d2ea6e53c8aae64bcc249  Theorems/LevitzkyTheorem/B.lean
+d6d64cc35b407f0b2df23989c766fe2aa9e9e944084fde776b527217ddf4ec0a  Theorems/LevitzkyTheorem/Equiv.lean
