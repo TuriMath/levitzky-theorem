@@ -1,0 +1,14 @@
+{
+  "slug": "LevitzkyTheorem",
+  "issue": "TuriMath/levitzky-theorem#1",
+  "tier": 3,
+  "source": "Lam, A First Course in Noncommutative Rings, Thm 10.30 (Levitzki 1950; Utumi 1963)",
+  "statement_provenance": "blind-double",
+  "verdict": "proved",
+  "attempts": {"formalize_rounds": 1, "equiv": 1, "prove": 1},
+  "mathlib_lemmas": ["set_has_maximal_iff_noetherian", "Submodule.span_induction", "Submodule.mem_sup", "Submodule.mem_span_singleton", "List.ofFn_succ'"],
+  "calibration": false,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "notes": "Direct proof with no quotient rings. N = maximal nilpotent two-sided ideal (exists by ACC). Step 1: a x a in N for all x implies a in N (else RaR+N is a bigger nilpotent ideal; products of blocks via NilIn.trans). Step 2: a nil right ideal lies in N, by choosing a not in N with {y | a y in N} maximal and iterating with (a x)^m = 0. Step 3: a nil left ideal: x R is a nil right ideal for each x in it. Mathlib had nothing on nil ideals; all ideal-power bookkeeping is custom (pr, NilIn)."
+}
