@@ -2,3 +2,4 @@
 import Theorems.LevitzkyTheorem.A
 import Theorems.LevitzkyTheorem.B
 import Theorems.LevitzkyTheorem.Equiv
+import Theorems.LevitzkyTheorem.Proof
